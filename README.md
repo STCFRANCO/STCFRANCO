@@ -1,16 +1,18 @@
-## Hi there 👋
+# Eliecer Franco
+Analista de Infraestrutura | DevOps e Automação com Python | Redes, Segurança, Cloud e Virtualização | Fundador STC FRANCO
 
-<!--
-**STCFRANCO/STCFRANCO** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou Analista de Infraestrutura e DevOps, com trajetória em TI e suporte técnico, e foco nos últimos 3 anos em redes corporativas, infraestrutura e segurança.
 
-Here are some ideas to get you started:
+Atuo com servidores Windows e Linux, Active Directory, virtualização Hyper-V, redes LAN/WAN, firewalls Fortinet e Palo Alto, VPNs e cloud Azure e AWS, e automação com Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou fundador da STC FRANCO, onde crio soluções como o PDV Suite, o Infinity Imóveis e um softphone corporativo.
+
+## Projetos em destaque
+- DriverBackup — backup e diagnóstico de drivers para Windows
+- gerenciador-diagnostico — diagnóstico e manutenção de estações corporativas
+- sistema-administracion-php — sistema de administração em PHP e MySQL
+- lancamentos-financeiros-node — controle de lançamentos financeiros em Node.js
+- concurso-educativo — jogo educativo de perguntas para sala de aula
+
+Site: https://stcfranco.com.br
+LinkedIn: https://www.linkedin.com/in/eliecer-g-f-cortez/
