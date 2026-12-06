@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/STCFRANCO/gerenciador-diagnostico/main/stc_mark.png" width="120" alt="STC FRANCO" />
+  <img src="https://raw.githubusercontent.com/STCFRANCO/gerenciador-diagnostico/main/stc_mark.png" width="140" height="140" style="border-radius: 50%; object-fit: cover; border: 3px solid #FF6B00;" alt="STC FRANCO" />
 </p>
+
+<p align="center"><em><strong>Soluções de TI para um futuro mais eficiente</strong></em></p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1931,50:0A66C2,100:FF6B00&height=180&section=header&text=Eliecer%20Franco&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Eliecer Franco — STC FRANCO" />
 
