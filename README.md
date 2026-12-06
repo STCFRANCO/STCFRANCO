@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/STCFRANCO/gerenciador-diagnostico/main/stc_mark.png" width="140" height="140" style="border-radius: 50%; object-fit: cover; border: 3px solid #FF6B00;" alt="STC FRANCO" />
+  <img src="https://raw.githubusercontent.com/STCFRANCO/STCFRANCO/main/stc_circular.png" width="140" height="140" alt="STC FRANCO" />
 </p>
 
 <p align="center"><em><strong>Soluções de TI para um futuro mais eficiente</strong></em></p>
