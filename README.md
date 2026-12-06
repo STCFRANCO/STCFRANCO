@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/STCFRANCO/STCFRANCO/main/stc_logo_semicircular.png" width="320" alt="STC FRANCO — DevOps, Redes, Infraestrutura de TI" />
+  <img src="https://raw.githubusercontent.com/STCFRANCO/STCFRANCO/main/stc_logo_final.png" width="320" alt="STC FRANCO — DevOps, Redes, Infraestrutura de TI" />
 </p>
 
 <p align="center"><em><strong>Soluções de TI para um futuro mais eficiente</strong></em></p>
