@@ -1,12 +1,25 @@
-# Eliecer Franco
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Eliecer%20Franco&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Eliecer Franco" />
 
-Analista de Infraestrutura | DevOps e Automação com Python | Redes, Segurança, Cloud e Virtualização | Fundador STC FRANCO
+<p align="center">
+  <a href="https://github.com/STCFRANCO"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=Analista+de+Infraestrutura;DevOps+e+Automa%C3%A7%C3%A3o+com+Python;Redes%2C+Seguran%C3%A7a%2C+Cloud+e+Virtualiza%C3%A7%C3%A3o;Fundador+STC+FRANCO" alt="Analista de Infraestrutura | DevOps e Automação com Python" /></a>
+</p>
+
+<p align="center">
+  <a href="https://stcfranco.com.br"><img src="https://img.shields.io/badge/Site-stcfranco.com.br-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site STC FRANCO" /></a>
+  <a href="https://www.linkedin.com/in/eliecer-g-f-cortez/"><img src="https://img.shields.io/badge/LinkedIn-Eliecer_Franco-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/STCFRANCO"><img src="https://img.shields.io/badge/GitHub-STCFRANCO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
 Sou Analista de Infraestrutura e DevOps, com trajetória em TI e suporte técnico, e foco nos últimos 3 anos em redes corporativas, infraestrutura e segurança.
 
 Atuo com servidores Windows e Linux, Active Directory, virtualização Hyper-V, redes LAN/WAN, firewalls Fortinet e Palo Alto, VPNs e cloud Azure e AWS, e automação com Python.
 
 Sou fundador da STC FRANCO, onde crio soluções como o PDV Suite, o Infinity Imóveis e um softphone corporativo.
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=STCFRANCO&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas do GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=STCFRANCO&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+</p>
 
 ## Tecnologias que uso
 
@@ -70,3 +83,5 @@ LinkedIn: https://www.linkedin.com/in/eliecer-g-f-cortez/
 ---
 
 *Eliecer Franco — Analista de Infraestrutura | DevOps e Automação com Python | Fundador STC FRANCO — https://github.com/STCFRANCO*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="" />
